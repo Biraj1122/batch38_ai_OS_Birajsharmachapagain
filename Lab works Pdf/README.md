@@ -15,6 +15,8 @@ Open a PDF by selecting its title. Lab 1 has no separate source folder. Labs 5 a
 | [BirajSharma_Batch-38-A.I_Lab 7_OS](BirajSharma_Batch-38-A.I_Lab%207_OS.pdf) | [lab_7](../lab_7/README.md) |
 | [BirajSharma_lab-8_batch-38-A.I](BirajSharma_lab-8_batch-38-A.I.pdf) | [lab_8](../lab_8/README.md) |
 | [BirajShrama_Race-conditions_22nd-Dec](BirajShrama_Race-conditions_22nd-Dec.pdf) | [Racebank](../Racebank/README.md) |
+| [Lab Session_ Thread Synchronization and Shared Memory Hazards](Lab%20Session_%20Thread%20Synchronization%20and%20Shared%20Memory%20Hazards.pdf) | [Thread_Synchronization](../Thread_Synchronization/README.md) |
+| [BirajSharma_OS_dead_lock_task_29th-dec-2026](BirajSharma_OS_dead_lock_task_29th-dec-2026.pdf) | [dead_lock](../dead_lock/README.md) |
 
 Additional material includes the [array exercises](../ArrayTask/README.md) and [data types Q&A](../lab4/OS_data_types_Q%26A.pdf).
 
