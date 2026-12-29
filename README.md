@@ -20,6 +20,7 @@ These C programs explore how Linux runs a program, organizes memory and coordina
 | [function](function/README.md) | Functions and process creation |
 | [ArrayTask](ArrayTask/README.md) | Arrays, strings and structures |
 | [Racebank](Racebank/README.md) | Race conditions in shared data |
+| [Thread_Synchronization](Thread_Synchronization/README.md) | Thread synchronization using mutexes and semaphores |
 
 [Browse all lab reports](Lab%20works%20Pdf/README.md)
 
@@ -39,6 +40,8 @@ Enter `25` at the prompt. The program should print `you entered: 25`.
 
 ## Working through the labs
 
-- Run each guide from its own folder. The commands put new executables in `build/` so the original files stay intact.
-- Compile each example separately. The thread exercises in `lab_8` and `Racebank` use `-pthread`.
-- Compare process IDs, addresses and thread output across runs. The values and execution order can vary.
+- Run each guide from its own folder.
+- Compile each program separately using GCC.
+- The thread exercises in `lab_8`, `Racebank` and `Thread_Synchronization` require the `-pthread` flag.
+- Compare process IDs, memory addresses and thread execution order across multiple runs.
+- Compare the unsynchronized programs in `Racebank` with the synchronized bank account program in `Thread_Synchronization` to understand the effect of mutexes.
