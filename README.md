@@ -8,7 +8,6 @@ These C programs explore how Linux runs a program, organizes memory and coordina
 
 | Folder | Topic |
 | --- | --- |
-| [Lab 1](Lab%20works%20Pdf/README.md) | PDF report only |
 | [lab2](lab2/README.md) | Compiling C programs |
 | [lab2.1](lab2.1/README.md) | Process information and memory |
 | [lab3](lab3/README.md) | Process lifetime and exit status |
