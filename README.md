@@ -21,6 +21,7 @@ These C programs explore how Linux runs a program, organizes memory and coordina
 | [ArrayTask](ArrayTask/README.md) | Arrays, strings and structures |
 | [Racebank](Racebank/README.md) | Race conditions in shared data |
 | [Thread_Synchronization](Thread_Synchronization/README.md) | Thread synchronization using mutexes and semaphores |
+| [dead_lock](dead_lock/README.md) | Circular wait and deadlock prevention using lock ordering |
 
 [Browse all lab reports](Lab%20works%20Pdf/README.md)
 
